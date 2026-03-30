@@ -1,7 +1,7 @@
 As of this moment, I am thinking of a medieval, gothic theme. Something like bloodborne, I want the player to feel anxious and tense.
 
-What happened here recently? Some kind of massacre
-What is about to happen? Monsters are about to come out and attack them
+What happened here recently? Monsters overran the town
+What is about to happen? Your about to arrive and be attacked by the monsters
 What should the player be on the lookout for? weapons and armor to make it easier to survive
 What rooms do this area normally contain?  Bodies or rubble
 How do people interact with this location before the player arrives? they lived in it
