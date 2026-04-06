@@ -22,6 +22,7 @@ What is not what it appears to be?
 It feels safe at first, but danger is nearby.
 Architecture & function:
 Gothic gate, stone walls, guard post, small barracks area.
+
 **Gameplay**
 Start area (low pressure)
 One light ambush to introduce danger
@@ -49,6 +50,7 @@ Rooms:
 Small homes, bedrooms, storage spaces.
 Architecture:
 Tight gothic streets, wood + stone structures.
+
 **Gameplay**
 First real combat space
 Enemies attack from:
@@ -109,6 +111,7 @@ Rooms:
 Nave, altar, side rooms, upper balcony.
 Architecture:
 Large gothic cathedral, tall ceilings, stained glass.
+
 **Gameplay**
 Slower, tense exploration
 Vertical combat (enemies above/below)
@@ -136,6 +139,7 @@ Rooms:
 Narrow tunnels, burial chambers, ritual room.
 Architecture:
 Cramped stone corridors, oppressive and dark.
+
 **Gameplay**
 High tension, close-quarters combat
 Limited movement space
