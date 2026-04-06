@@ -4,6 +4,7 @@ I designed these areas to support a gothic, Bloodborne-inspired town overrun by 
 
 
 **1. Abandoned Gatehouse**
+
 Narrative
 Where is this place in the world?
 The main entrance to the town; the player’s point of arrival.
@@ -28,6 +29,7 @@ Player receives first weapon
 Teaches: stay alert immediately
 
 **2. Bloodied Residential Street**
+
 Narrative
 Where is this place?
 Main living area of the town.
@@ -57,6 +59,7 @@ Optional house interiors = risk/reward
 Teaches: threats come from all directions
 
 **3. Collapsed Market Square**
+
 Narrative
 Where is this place?
 Central hub where townspeople gathered.
@@ -76,6 +79,7 @@ Rooms:
 Market stalls, storage, broken carts.
 Architecture:
 Open plaza with gothic elements and destruction.
+
 **Gameplay**
 First multi-directional combat arena
 Several encounters possible
@@ -85,6 +89,7 @@ Stronger enemies
 Combat in open space
 
 **4. Desecrated Chapel**
+
 Narrative
 Where is this place?
 Religious center of the town.
@@ -111,6 +116,7 @@ Key retrieval moment
 Acts as a tone shift (less chaos, more dread)
 
 **5. Catacombs Ritual Chamber**
+
 Narrative
 Where is this place?
 Underground beneath the chapel.
