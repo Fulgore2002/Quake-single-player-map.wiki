@@ -13,7 +13,7 @@ Early enemies, basic supplies.
 What is valuable?
 Starter weapon, small ammo.
 Who’s in control?
-No one—the town has fallen.
+No one the town has fallen.
 What is not what it appears to be?
 It feels safe at first, but danger is nearby.
 Architecture & function:
@@ -23,6 +23,7 @@ Start area (low pressure)
 One light ambush to introduce danger
 Player receives first weapon
 Teaches: stay alert immediately
+
 2. Bloodied Residential Street
 Narrative
 Where is this place?
@@ -34,7 +35,7 @@ Monsters are still hunting.
 What should the player look for?
 Hidden supplies in homes, threats from alleys/windows.
 What is valuable?
-Ammo, armor in side houses.
+Ammo, armor inside houses.
 Who’s in control?
 Roaming monsters.
 What is not what it appears to be?
@@ -51,6 +52,7 @@ Alleys
 Behind the player
 Optional house interiors = risk/reward
 Teaches: threats come from all directions
+
 3. Collapsed Market Square
 Narrative
 Where is this place?
@@ -74,10 +76,11 @@ Open plaza with gothic elements and destruction.
 Gameplay
 First multi-directional combat arena
 Several encounters possible
-Player can retreat (important for pacing)
+Player can retreat
 Introduces:
 Stronger enemies
 Combat in open space
+
 4. Desecrated Chapel
 Narrative
 Where is this place?
@@ -103,6 +106,7 @@ Slower, tense exploration
 Vertical combat (enemies above/below)
 Key retrieval moment
 Acts as a tone shift (less chaos, more dread)
+
 5. Catacombs Ritual Chamber
 Narrative
 Where is this place?
