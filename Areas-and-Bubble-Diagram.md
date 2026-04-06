@@ -89,7 +89,7 @@ Narrative
 Where is this place?
 Religious center of the town.
 What happened recently?
-People sought refuge here—something went wrong.
+People sought refuge here something went wrong.
 What is about to happen?
 The player uncovers the truth behind the outbreak.
 What should the player look for?
@@ -115,7 +115,7 @@ Narrative
 Where is this place?
 Underground beneath the chapel.
 What happened recently?
-A ritual or event triggered the town’s سقوط.
+A ritual or event triggered the town’s collapse
 What is about to happen?
 The source of corruption confronts the player.
 What should the player look for?
