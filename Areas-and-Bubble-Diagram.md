@@ -3,7 +3,7 @@ I designed these areas to support a gothic, Bloodborne-inspired town overrun by 
 <img width="1427" height="544" alt="singal player quake bubble map" src="https://github.com/user-attachments/assets/5233f089-fa93-4ffb-8d10-b1383c4c3434" />
 
 
-1. Abandoned Gatehouse
+**1. Abandoned Gatehouse**
 Narrative
 Where is this place in the world?
 The main entrance to the town; the player’s point of arrival.
@@ -21,13 +21,13 @@ What is not what it appears to be?
 It feels safe at first, but danger is nearby.
 Architecture & function:
 Gothic gate, stone walls, guard post, small barracks area.
-Gameplay
+**Gameplay**
 Start area (low pressure)
 One light ambush to introduce danger
 Player receives first weapon
 Teaches: stay alert immediately
 
-2. Bloodied Residential Street
+**2. Bloodied Residential Street**
 Narrative
 Where is this place?
 Main living area of the town.
@@ -47,7 +47,7 @@ Rooms:
 Small homes, bedrooms, storage spaces.
 Architecture:
 Tight gothic streets, wood + stone structures.
-Gameplay
+**Gameplay**
 First real combat space
 Enemies attack from:
 Windows
@@ -56,7 +56,7 @@ Behind the player
 Optional house interiors = risk/reward
 Teaches: threats come from all directions
 
-3. Collapsed Market Square
+**3. Collapsed Market Square**
 Narrative
 Where is this place?
 Central hub where townspeople gathered.
@@ -76,7 +76,7 @@ Rooms:
 Market stalls, storage, broken carts.
 Architecture:
 Open plaza with gothic elements and destruction.
-Gameplay
+**Gameplay**
 First multi-directional combat arena
 Several encounters possible
 Player can retreat
@@ -84,7 +84,7 @@ Introduces:
 Stronger enemies
 Combat in open space
 
-4. Desecrated Chapel
+**4. Desecrated Chapel**
 Narrative
 Where is this place?
 Religious center of the town.
@@ -104,13 +104,13 @@ Rooms:
 Nave, altar, side rooms, upper balcony.
 Architecture:
 Large gothic cathedral, tall ceilings, stained glass.
-Gameplay
+**Gameplay**
 Slower, tense exploration
 Vertical combat (enemies above/below)
 Key retrieval moment
 Acts as a tone shift (less chaos, more dread)
 
-5. Catacombs Ritual Chamber
+**5. Catacombs Ritual Chamber**
 Narrative
 Where is this place?
 Underground beneath the chapel.
@@ -130,7 +130,7 @@ Rooms:
 Narrow tunnels, burial chambers, ritual room.
 Architecture:
 Cramped stone corridors, oppressive and dark.
-Gameplay
+**Gameplay**
 High tension, close-quarters combat
 Limited movement space
 Final encounter:
