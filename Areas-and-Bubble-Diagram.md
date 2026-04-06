@@ -1,6 +1,6 @@
 I designed these areas to support a gothic, Bloodborne-inspired town overrun by monsters, where the player arrives shortly after the fall. Each area reflects a different stage of the town’s collapse and builds tension through environmental storytelling and gameplay pacing.
 
-<img width="1427" height="544" alt="singal player quake bubble map" src="https://github.com/user-attachments/assets/5233f089-fa93-4ffb-8d10-b1383c4c3434" />
+<img width="1448" height="663" alt="singal player quake bubble map" src="https://github.com/user-attachments/assets/d02c5f45-acb8-4478-9aea-f415e5bd5cd0" />
 
 
 **1. Abandoned Gatehouse**
