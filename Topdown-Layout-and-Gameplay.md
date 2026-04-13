@@ -18,6 +18,14 @@ Player enters from Outer Street
 Sees open space → feels exposed
 Moves forward → triggers encounter
 
+Encounter Design
+
+Encounter 1 (Main Fight):
+
+Enemies:
+2x Grunts (shotgun enemies)
+2x Rottweilers (rush player)
+
 
 Chapel Interior
 
@@ -41,3 +49,11 @@ Player Flow
 Player enters → quiet, tense space
 Moves toward altar → triggers encounter
 Must retrieve key → unlock next area
+
+Encounter Design
+
+Encounter 1 (Ambush):
+
+Enemies:
+2x Knights (melee)
+1x Enforcer (ranged, balcony)
