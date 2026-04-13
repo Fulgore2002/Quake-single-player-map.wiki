@@ -55,5 +55,7 @@ Encounter Design
 Encounter 1 (Ambush):
 
 Enemies:
+
 2x Knights (melee)
+
 1x Enforcer (ranged, balcony)
