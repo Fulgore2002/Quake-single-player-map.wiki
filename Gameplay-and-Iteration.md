@@ -1,0 +1,1 @@
+In my new iteration. I added a lake were your supposed to get a key down there that going to open the door to the chapel. However right now the door does not work because the player can walk through it.
